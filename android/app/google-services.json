@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "850735409079",
+    "project_id": "bonifacio2-11f3c",
+    "storage_bucket": "bonifacio2-11f3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850735409079:android:18d639e19f39cc86ebea32",
+        "android_client_info": {
+          "package_name": "com.example.bonifacio_rojas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW4IUFLxKvFOCE_Nig1ncatveYx3cbAHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850735409079:android:b3d48a432342f7eaebea32",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW4IUFLxKvFOCE_Nig1ncatveYx3cbAHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
